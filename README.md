@@ -8,7 +8,12 @@
 
 ---
 
-# Published Articles
+<img width="100%" src="docs/img/at_en_hero.svg" alt="Published Texts"/>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=820&lines=Published+on+the+Crescendo+Juntos+blog%3BInternet+of+Things%3BAI+in+healthcare%3BEthics+in+the+use+of+technology" alt=""/>
+</p>
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/Blog-Crescendo_Juntos-1E3A8A?style=for-the-badge&logo=blogger&logoColor=white" alt="Crescendo Juntos blog"/>
@@ -34,6 +39,8 @@
 </p>
 
 ---
+
+<img width="100%" src="docs/img/at_en_sec_1.svg" alt=""/>
 
 ## 📚 Showcase
 
@@ -85,38 +92,22 @@
 | [AI in Modern Medicine](textos/Intelig%C3%AAncia%20Artificial%20na%20Medicina%20Moderna.md) | Introduction · Telemedicine · Drawbacks and Challenges · Application Examples · Conclusion | 7 | ~4 min |
 | [Ethics in AI](textos/%C3%89tica%20na%20Intelig%C3%AAncia%20Artificial.md) | Introduction · Deepfakes · Privacy and Data Collection · Job Market · Conclusion | — | ~3 min |
 
+<img width="100%" src="docs/img/at_en_sec_2.svg" alt=""/>
+
 ## 🧠 Topic map
 
-```mermaid
-mindmap
-  root((Published Articles))
-    Smart Cities
-      Internet of Things
-      Traffic sensors
-      Connected cameras
-      Privacy and security
-      Inequality and inclusion
-    AI in Medicine
-      Image-based diagnosis
-      Telemedicine
-      Surgical robots
-      Costs and dependence
-    Ethics in AI
-      Deepfakes
-      Data collection
-      Job market
-```
+<p align="center">
+  <img src="docs/img/mm_README_1.svg" alt="Diagram 1"/>
+</p>
 
 All three articles follow the same reasoning: present the technology, show where it is already applied, weigh the
 challenges and conclude with a position.
 
-```mermaid
-flowchart LR
-    A["🔎 Introduction<br/>technology context"] --> B["⚙️ Applications<br/>real examples"]
-    B --> C["⚠️ Challenges<br/>risks and limits"]
-    C --> D["✅ Conclusion<br/>position"]
-    D --> E["📖 References"]
-```
+<p align="center">
+  <img src="docs/img/mm_README_2.svg" alt="Diagram 2"/>
+</p>
+
+<img width="100%" src="docs/img/at_en_sec_3.svg" alt=""/>
 
 ## 💡 Did you know?
 
@@ -159,6 +150,8 @@ AI-generated image, which places great responsibility on those who produce this 
 
 </details>
 
+<img width="100%" src="docs/img/at_en_sec_4.svg" alt=""/>
+
 ## 📁 Repository Structure
 
 ```text
@@ -184,4 +177,8 @@ Textos-Publicados/
 
 <p align="center">
   🌐 <a href="README.pt-BR.md">Ler esta página em português</a>
+</p>
+
+<p align="center">
+  <img width="100%" src="docs/img/at_rodape.svg" alt=""/>
 </p>

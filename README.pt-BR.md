@@ -8,7 +8,12 @@
 
 ---
 
-# Textos Publicados
+<img width="100%" src="docs/img/at_pt_hero.svg" alt="Textos Publicados"/>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=820&lines=Publicados+no+blog+Crescendo+Juntos%3BInternet+das+Coisas%3BIA+na+sa%C3%BAde%3B%C3%89tica+no+uso+da+tecnologia" alt=""/>
+</p>
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/Blog-Crescendo_Juntos-1E3A8A?style=for-the-badge&logo=blogger&logoColor=white" alt="Blog Crescendo Juntos"/>
@@ -34,6 +39,8 @@
 </p>
 
 ---
+
+<img width="100%" src="docs/img/at_pt_sec_1.svg" alt=""/>
 
 ## 📚 Vitrine
 
@@ -82,38 +89,22 @@
 | [IA na Medicina Moderna](textos/Intelig%C3%AAncia%20Artificial%20na%20Medicina%20Moderna.md) | Introdução · Telemedicina · Desvantagens e Desafios · Exemplos de Aplicação · Conclusão | 7 | ~4 min |
 | [Ética na IA](textos/%C3%89tica%20na%20Intelig%C3%AAncia%20Artificial.md) | Introdução · Deepfakes · Privacidade e Coleta de Dados · Mercado de Trabalho · Conclusão | — | ~3 min |
 
+<img width="100%" src="docs/img/at_pt_sec_2.svg" alt=""/>
+
 ## 🧠 Mapa dos temas
 
-```mermaid
-mindmap
-  root((Textos Publicados))
-    Cidades Inteligentes
-      Internet das Coisas
-      Sensores de tráfego
-      Câmeras conectadas
-      Privacidade e segurança
-      Desigualdade e inclusão
-    IA na Medicina
-      Diagnóstico por imagem
-      Telemedicina
-      Robôs cirúrgicos
-      Custos e dependência
-    Ética na IA
-      Deepfakes
-      Coleta de dados
-      Mercado de trabalho
-```
+<p align="center">
+  <img src="docs/img/mm_README_pt-BR_1.svg" alt="Diagrama 1"/>
+</p>
 
 Os três textos seguem o mesmo raciocínio: apresentar a tecnologia, mostrar onde ela já é aplicada, pesar os
 desafios e concluir com um posicionamento.
 
-```mermaid
-flowchart LR
-    A["🔎 Introdução<br/>contexto da tecnologia"] --> B["⚙️ Aplicações<br/>exemplos reais"]
-    B --> C["⚠️ Desafios<br/>riscos e limites"]
-    C --> D["✅ Conclusão<br/>posicionamento"]
-    D --> E["📖 Referências"]
-```
+<p align="center">
+  <img src="docs/img/mm_README_pt-BR_2.svg" alt="Diagrama 2"/>
+</p>
+
+<img width="100%" src="docs/img/at_pt_sec_3.svg" alt=""/>
 
 ## 💡 Você sabia?
 
@@ -156,6 +147,8 @@ Grande parte da população ainda não tem conhecimento e discernimento suficien
 
 </details>
 
+<img width="100%" src="docs/img/at_pt_sec_4.svg" alt=""/>
+
 ## 📁 Estrutura do Repositório
 
 ```text
@@ -180,4 +173,8 @@ Textos-Publicados/
 
 <p align="center">
   🌐 <a href="README.md">Read this page in English</a>
+</p>
+
+<p align="center">
+  <img width="100%" src="docs/img/at_rodape.svg" alt=""/>
 </p>
